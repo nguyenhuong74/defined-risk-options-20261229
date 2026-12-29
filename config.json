@@ -1,0 +1,11 @@
+{
+  "name": "Defined Risk Options",
+  "kind": "options",
+  "assetClass": "option",
+  "fracPerSymbol": 0.0025,
+  "maxPicks": 10,
+  "minTradeFrac": 0.001,
+  "maxDrawdown": 0.02,
+  "threshold": 0.004,
+  "allowShort": false
+}
